@@ -1,0 +1,2 @@
+# tujuh
+gatau pusing
